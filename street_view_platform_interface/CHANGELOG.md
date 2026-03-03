@@ -1,3 +1,9 @@
+## 1.0.9
+
+* Dart 3 compatibility: replace removed `hashValues`/`hashList` from `dart:ui` with `Object.hash`/`Object.hashAll`.
+* Update SDK constraint to `>=3.0.0 <4.0.0`.
+* Update dependencies: `plugin_platform_interface` to `^2.1.8`, `stream_transform` to `^2.1.1`, `meta` to `^1.17.0`.
+
 ## 1.0.8
 
 * Add get fun nativeStreetViewCreatedCount, record created count of native street view.
